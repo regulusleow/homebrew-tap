@@ -4,14 +4,9 @@ require "open3"
 class Astrolabe < Formula
   desc "Runtime UI inspection for AI coding agents"
   homepage "https://github.com/regulusleow/astrolabe"
-  url "https://github.com/regulusleow/astrolabe/archive/refs/tags/2.3.0.tar.gz"
-  sha256 "0657eb9976e8952667c1f822135a3cd921b4aba143b7fccc1988e5a5cbc4d2c3"
+  url "https://github.com/regulusleow/astrolabe/archive/refs/tags/2.4.0.tar.gz"
+  sha256 "fce3e8ff4bc16ceb03a776699ae2238ac373922e4b1ff819f02f271088691a3f"
   license "Apache-2.0"
-
-  bottle do
-    root_url "https://ghcr.io/v2/regulusleow/tap"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "86338ef96adcad4756c4d1dff23b87ecf3751099cb8cae28b7dc8d2ff6d2712e"
-  end
 
   depends_on xcode: ["15.0", :build]
   depends_on arch: :arm64
