@@ -8,6 +8,12 @@ class Astrolabe < Formula
   sha256 "d90de79d75da2eba2f0ec0d538af95c5139a39709cbd8d107fe6b6605d227f39"
   license "Apache-2.0"
 
+  bottle do
+    root_url "https://ghcr.io/v2/regulusleow/tap"
+    manifest_sha256 "caac12283001275e373f81109af1e9a443ccc5ce2fae55ff3ee16d4ef1623e14"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "8baed092eb9ccc6cb012c7eaa9dcbb10733d0fc40479f41bb7d4a8686c05b661"
+  end
+
   depends_on xcode: ["15.0", :build]
   depends_on arch: :arm64
   depends_on macos: :ventura
